@@ -254,13 +254,6 @@ Levantan el contexto completo de Spring (`@SpringBootTest` + `@AutoConfigureMock
 ./mvnw test
 ```
 
-## 🗺️ Próximos pasos
-
-- [ ] Migrar de H2 en memoria a PostgreSQL con persistencia real
-- [ ] Paginación en los endpoints de listado
-- [ ] Documentación interactiva con OpenAPI/Swagger
-- [ ] Autenticación y autorización
-
 ## 👤 Autor
 
 **David Riascos**
